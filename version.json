@@ -1,5 +1,5 @@
 {
-  "version": "3.5",
-  "url": "https://github.com/mfurqanptv-spec/teachtalk-releases/releases/download/v3.5/TeachTalkSetup.exe",
-  "notes": "Ctrl+U voice volume applies live; Cancel restores the original level. Automatic reconnect after connection drops, cancellable with the connection key. Includes earlier audio, slider and administration fixes."
+  "version": "3.6",
+  "url": "https://github.com/mfurqanptv-spec/teachtalk-releases/releases/download/v3.6/TeachTalkSetup.exe",
+  "notes": "Account disable/re-enable, direct account editing from online users, confirmed two-step account rename and channel-operator ban-list fixes. Includes live individual volume and automatic reconnect fixes."
 }
